@@ -7,7 +7,7 @@ weight = 30
 
 Список реализаций проектов курса (и не только). Для каждого проекта указана ссылка на код, язык программирования/фреймворк, и ссылка на ревью.
 
-42 реализаций, 21 ревью.
+45 реализаций, 22 ревью.
 
 [Полная версия таблицы с реализациями проектов](https://zhukovsd.github.io/java-backend-learning-course/finished-projects) на всех языках программирования, не только Go.
 
@@ -37,6 +37,8 @@ weight = 30
 | [hangman](https://github.com/themidnightdev404/hangman) | [themidnightdev404](https://github.com/themidnightdev404) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/hangman/hangman-midnight.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [hangman-golang](https://github.com/Sss330/hangman-golang) | [Sss330](https://github.com/Sss330) | Go |  |  |
 | [hangman-go](https://github.com/fanat1kq/hangman-go) | [fanat1kq](https://github.com/fanat1kq) | Go |  |  |
+| [hangman-go](https://github.com/DarkRubin/hangman-go) | [DarkRubin](https://github.com/DarkRubin) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/hangman/darkrubin-hangman.md) | Юра [@yosakohf](https://t.me/yosakohf) |
+| [gohangman](https://github.com/AntonFeoktistov/gohangman) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
 
 
 ## Симуляция
@@ -52,6 +54,7 @@ weight = 30
 | [simulation-go](https://github.com/romalxr/simulation-go) | [romalxr](https://github.com/romalxr) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/simlulation/romalxr-simulation.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [simulation-go](https://github.com/Iposhka54/simulation-go) | [Iposhka54](https://github.com/Iposhka54) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/simlulation/Iposhka54-simulation.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [simulation](https://github.com/themidnightdev404/simulation) | [themidnightdev404](https://github.com/themidnightdev404) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/simlulation/themidnightdev404-simulation.md) | Юра [@yosakohf](https://t.me/yosakohf) |
+| [simulation-go](https://github.com/DarkRubin/simulation-go) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
 
 
 ## Обмен валют
