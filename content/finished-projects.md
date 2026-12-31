@@ -7,7 +7,7 @@ weight = 30
 
 Список реализаций проектов курса (и не только). Для каждого проекта указана ссылка на код, язык программирования/фреймворк, и ссылка на ревью.
 
-45 реализаций, 22 ревью.
+50 реализаций, 22 ревью.
 
 [Полная версия таблицы с реализациями проектов](https://zhukovsd.github.io/java-backend-learning-course/finished-projects) на всех языках программирования, не только Go.
 
@@ -39,6 +39,8 @@ weight = 30
 | [hangman-go](https://github.com/fanat1kq/hangman-go) | [fanat1kq](https://github.com/fanat1kq) | Go |  |  |
 | [hangman-go](https://github.com/DarkRubin/hangman-go) | [DarkRubin](https://github.com/DarkRubin) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/hangman/darkrubin-hangman.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [gohangman](https://github.com/AntonFeoktistov/gohangman) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
+| [Hangman_go](https://github.com/SahaPWNZ/Hangman_go) | [SahaPWNZ](https://github.com/SahaPWNZ) | Go |  |  |
+| [hangmangolang](https://github.com/lolipokzz/hangmangolang) | [lolipokzz](https://github.com/lolipokzz) | Go |  |  |
 
 
 ## Симуляция
@@ -55,6 +57,7 @@ weight = 30
 | [simulation-go](https://github.com/Iposhka54/simulation-go) | [Iposhka54](https://github.com/Iposhka54) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/simlulation/Iposhka54-simulation.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [simulation](https://github.com/themidnightdev404/simulation) | [themidnightdev404](https://github.com/themidnightdev404) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/simlulation/themidnightdev404-simulation.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [simulation-go](https://github.com/DarkRubin/simulation-go) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
+| [gosim](https://github.com/AntonFeoktistov/gosim) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
 
 
 ## Обмен валют
@@ -70,6 +73,8 @@ weight = 30
 | [Currency-Exchange](https://gitlab.com/fanatioon/Currency-Exchange) | [fanatioon](https://gitlab.com/fanatioon) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/currenyExchange/review.md) | Юра [@yosakohf](https://t.me/yosakohf) |
 | [Currency-Exchange](https://github.com/ETOOOOOOCHAAAAAAAAAAI/Currency-Exchange) | [ETOOOOOOCHAAAAAAAAAAI](https://github.com/ETOOOOOOCHAAAAAAAAAAI) | Go |  |  |
 | [go-currency-exchange-converter](https://github.com/KostaPo/go-currency-exchange-converter) | [KostaPo](https://github.com/KostaPo) | Go |  |  |
+| [gocurr](https://github.com/AntonFeoktistov/gocurr) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
+| [currency-exchange-golang](https://github.com/DarkRubin/currency-exchange-golang) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
 
 
 ## Теннисное табло
